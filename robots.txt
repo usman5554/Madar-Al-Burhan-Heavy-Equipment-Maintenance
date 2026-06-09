@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Keep the CMS admin out of search results
+Disallow: /admin
+
+Sitemap: https://www.madaralburhan.ae/sitemap.xml
